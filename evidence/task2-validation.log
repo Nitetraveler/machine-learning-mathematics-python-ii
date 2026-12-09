@@ -1,0 +1,7 @@
+PASS: Test R2 = 0.955888
+PASS: Test RMSE = 10.3924 ms
+PASS: Normal equations match least squares
+PASS: Gradient descent matches closed form
+PASS: True generating coefficients recovered
+PASS: Ridge coefficient norms shrink monotonically
+Task 2 verification: PASS

@@ -1,0 +1,11 @@
+PASS: Batch size = 500
+PASS: Actual incidents = 65
+PASS: Generated alerts = 64
+PASS: f1 = 99.2200%
+PASS: precision = 100.0000%
+PASS: recall = 98.4600%
+PASS: root_cause_accuracy_on_detected = 100.0000%
+PASS: Alert union arithmetic
+PASS: Root-cause accounting
+PASS: Top five anomalies recorded
+Task 8 verification: PASS

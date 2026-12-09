@@ -1,0 +1,4 @@
+Stable sigmoid: [0.  0.5 1. ]
+Expected naive sigmoid failure: overflow encountered in exp
+PASS: Stable sigmoid handles extreme inputs
+PASS: Naive sigmoid overflow reproduced

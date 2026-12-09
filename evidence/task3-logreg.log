@@ -1,0 +1,16 @@
+gradient check relative error: 2.00e-11 -> PASS
+GD finished: iterations=1102 lr=0.9224 grad_norm=9.97e-09 loss=0.11010
+max |w_ours - w_sklearn| = 6.89e-05
+
+parameter             ours   sklearn
+bias               -3.1663   -3.1663
+cpu_util            1.4674    1.4674
+mem_util           -0.1377   -0.1377
+req_rate           -1.7349   -1.7349
+disk_io_wait        0.0266    0.0266
+gc_pause_ms         1.3394    1.3394
+net_retrans         0.4364    0.4364
+p95_latency_ms      0.4478    0.4479
+error_rate          1.0296    1.0295
+
+validation accuracy @0.5 = 0.9817

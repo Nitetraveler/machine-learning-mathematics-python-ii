@@ -1,0 +1,6 @@
+PASS: train: 3600 rows, no missing values
+PASS: val: 1200 rows, no missing values
+PASS: test: 1200 rows, no missing values
+PASS: Dataset split 3600/1200/1200
+PASS: All four categories present
+Task 1 verification: PASS

@@ -1,0 +1,3 @@
+Cholesky failed: Matrix is not positive definite
+Smallest covariance eigenvalue: 0.000e+00
+Hint: drop zero-variance features or use --shrink 1e-3

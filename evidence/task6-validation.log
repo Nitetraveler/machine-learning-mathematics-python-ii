@@ -1,0 +1,10 @@
+PASS: Log-density matches SciPy
+PASS: Positive-definite covariance
+PASS: Cholesky factorisation identity
+PASS: Original eight-feature detector restored
+PASS: Mean d2 = 8.215845
+PASS: False-positive rate = 0.000948
+PASS: ROC AUC = 0.999879
+PASS: Precision = 99.3243%
+PASS: Recall = 98.6577%
+Task 6 verification: PASS

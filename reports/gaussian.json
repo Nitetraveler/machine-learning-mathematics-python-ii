@@ -1,0 +1,29 @@
+{
+  "max_diff_logpdf_scipy": 1.1368683772161603e-12,
+  "chi2_threshold": 26.12448155837614,
+  "val_normal_mean_d2": 8.215844746288232,
+  "val_normal_fpr": 0.0009478672985781991,
+  "test_auc": 0.9998786710004534,
+  "test_precision": 0.9932432432432432,
+  "test_recall": 0.9865771812080537,
+  "test_f1": 0.9898989898989898,
+  "threshold_f1": 24.22250694712801,
+  "optimised_precision": 0.9866666666666667,
+  "optimised_recall": 0.9932885906040269,
+  "optimised_f1": 0.9899665551839465,
+  "per_category_recall": {
+    "cpu_saturation": 0.9655172413793104,
+    "memory_leak": 1.0,
+    "network_degradation": 1.0
+  },
+  "features": [
+    "cpu_util",
+    "mem_util",
+    "req_rate",
+    "disk_io_wait",
+    "gc_pause_ms",
+    "net_retrans",
+    "p95_latency_ms",
+    "error_rate"
+  ]
+}

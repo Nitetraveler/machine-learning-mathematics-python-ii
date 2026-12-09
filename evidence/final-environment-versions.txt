@@ -1,0 +1,9 @@
+PASS: numpy 1.26.4
+PASS: scipy 1.11.4
+PASS: pandas 2.1.4
+PASS: sklearn 1.3.2
+PASS: pytest 7.4.4
+PASS: contourpy 1.3.1
+PASS: matplotlib 3.9.2
+PASS: Matplotlib rendering operational
+PASS: All original numerical dependencies restored

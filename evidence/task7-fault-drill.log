@@ -1,0 +1,22 @@
+Checking deliberate incorrect tanh derivative:
+  W1: relative error 4.69e-01
+  b1: relative error 4.05e-01
+  W2: relative error 1.24e-10
+  b2: relative error 3.64e-11
+Gradient check:
+  W1: relative error 4.69e-01
+  b1: relative error 4.05e-01
+  W2: relative error 1.24e-10
+  b2: relative error 3.64e-11
+Worst relative error: 4.69e-01 -> FAIL
+PASS: Training refused incorrect gradient
+
+Checking restored derivative:
+  W1: relative error 1.97e-10
+  b1: relative error 9.01e-11
+  W2: relative error 1.24e-10
+  b2: relative error 3.64e-11
+Broken gradient error: 4.68972242e-01
+Correct gradient error: 1.97400562e-10
+PASS: Hidden-layer fault detected
+PASS: Correct backpropagation restored

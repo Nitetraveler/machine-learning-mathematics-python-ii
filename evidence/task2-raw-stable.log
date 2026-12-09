@@ -1,0 +1,9 @@
+cond(X'X) raw: 6.616e+07
+largest Hessian eigenval: 1.375e+06
+max stable lr (2/L): 1.455e-06
+iter     0 lr=1.0e-06 mse=1.4136e+04
+iter  1000 lr=1.0e-06 mse=1.2857e+03
+iter  2000 lr=1.0e-06 mse=1.0497e+03
+iter  3000 lr=1.0e-06 mse=9.2441e+02
+iter  4000 lr=1.0e-06 mse=8.4400e+02
+iter  4999 lr=1.0e-06 mse=7.8648e+02

@@ -1,0 +1,11 @@
+Features used: 8 shrink=0.0
+max |logpdf ours - scipy| = 1.14e-12
+Chi-square threshold: 26.1245 (alpha=0.001, df=8)
+Normal validation mean d^2: 8.215845
+Normal validation FPR: 0.000948
+Test ROC AUC: 0.999879
+Chi2 threshold: precision=0.9932 recall=0.9866 f1=0.9899
+F1 threshold 24.2225: precision=0.9867 recall=0.9933 f1=0.9900
+Recall cpu_saturation      : 0.9655
+Recall memory_leak         : 1.0000
+Recall network_degradation : 1.0000

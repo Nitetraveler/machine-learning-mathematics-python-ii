@@ -1,0 +1,5 @@
+Correct gradient error:  1.99841794e-11
+Broken gradient error:   9.90029961e-01
+Restored gradient error: 1.99841794e-11
+PASS: Gradient checking detects intentional fault
+PASS: Correct gradient restored

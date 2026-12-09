@@ -1,0 +1,16 @@
+Author: Tariq Hussain
+Lab: Mathematics and Python Implementation II
+Linear regression R2: 0.9558880501645984
+Regression RMSE: 10.392364712899482
+Logistic accuracy: 0.9816666666666667
+Logistic AUC: 0.9996487844749966
+PCA AUC: 0.9980523502704359
+Gaussian AUC: 0.9998786710004534
+Gaussian FPR: 0.0009478672985781991
+MLP accuracy: 0.9991666666666666
+MLP macro F1: 0.9977072091628936
+Batch evaluation: {'f1': 0.9922, 'precision': 1.0, 'recall': 0.9846, 'root_cause_accuracy_on_detected': 1.0}
+Newton iterations: 8
+GD iterations: 1102
+Newton weight difference: 6.706433573477888e-07
+Newton runtime speedup: 20.34480558770723

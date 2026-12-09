@@ -1,0 +1,11 @@
+PASS: confusion matches scikit-learn
+PASS: precision matches scikit-learn
+PASS: recall matches scikit-learn
+PASS: f1 matches scikit-learn
+PASS: roc_auc matches scikit-learn
+PASS: Test ROC AUC = 0.999649
+PASS: F1 threshold = 0.318721
+PASS: Cost threshold = 0.157914
+PASS: Best CV lambda = 0.0001
+PASS: Five regularisation strengths evaluated
+Task 4 verification: PASS

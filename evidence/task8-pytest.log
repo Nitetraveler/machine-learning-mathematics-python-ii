@@ -1,0 +1,17 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-7.4.4, pluggy-1.7.0 -- /home/ubuntu/aiops-ml-lab/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/ubuntu/aiops-ml-lab
+configfile: pytest.ini
+testpaths: tests
+collecting ... collected 7 items
+
+tests/test_math.py::test_sigmoid_is_stable PASSED                        [ 14%]
+tests/test_math.py::test_auc_matches_sklearn_with_ties PASSED            [ 28%]
+tests/test_math.py::test_logreg_gradient PASSED                          [ 42%]
+tests/test_math.py::test_pca_reconstruction_identity PASSED              [ 57%]
+tests/test_math.py::test_gaussian_logpdf_matches_scipy PASSED            [ 71%]
+tests/test_math.py::test_gaussian_rejects_singular_covariance PASSED     [ 85%]
+tests/test_math.py::test_mlp_gradients PASSED                            [100%]
+
+============================== 7 passed in 0.94s ===============================

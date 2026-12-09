@@ -1,0 +1,7 @@
+PASS: Newton iterations = 8
+PASS: GD iterations = 1102
+PASS: Weight difference = 6.7064335735e-07
+PASS: Gradient norm = 4.2597455872e-15
+PASS: Runtime speedup = 20.34x
+PASS: Mathematical explanation preserved
+Challenge verification: PASS

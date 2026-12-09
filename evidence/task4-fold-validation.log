@@ -1,0 +1,6 @@
+PASS: Fold 1: train=2880, validation=720, overlap=0
+PASS: Fold 2: train=2880, validation=720, overlap=0
+PASS: Fold 3: train=2880, validation=720, overlap=0
+PASS: Fold 4: train=2880, validation=720, overlap=0
+PASS: Fold 5: train=2880, validation=720, overlap=0
+PASS: All training rows validated exactly once

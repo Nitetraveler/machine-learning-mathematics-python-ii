@@ -1,0 +1,9 @@
+PASS: SVD matches covariance eigendecomposition
+PASS: Explained variance matches scikit-learn
+PASS: Eckart-Young reconstruction identity
+PASS: Full-rank reconstruction
+PASS: Monotonic reconstruction error
+PASS: Principal axes are orthonormal
+PASS: Retained components = 3
+PASS: Test ROC AUC = 0.998052
+Task 5 verification: PASS

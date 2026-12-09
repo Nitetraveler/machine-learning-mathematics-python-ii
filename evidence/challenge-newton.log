@@ -1,0 +1,29 @@
+Training rows: 3600
+Parameters: 9
+Regularisation: 0.01
+
+========== NEWTON OPTIMISATION ==========
+Newton iteration 01: gradient norm=5.2536316943e-01 loss=0.6931471806
+Newton iteration 02: gradient norm=1.2977884474e-01 loss=0.1949921291
+Newton iteration 03: gradient norm=4.3104873498e-02 loss=0.1259198973
+Newton iteration 04: gradient norm=1.1758952650e-02 loss=0.1116445097
+Newton iteration 05: gradient norm=1.5545330427e-03 loss=0.1101296378
+Newton iteration 06: gradient norm=3.3932971590e-05 loss=0.1100998949
+Newton iteration 07: gradient norm=1.6951441949e-08 loss=0.1100998803
+Newton iteration 08: gradient norm=4.2597455872e-15 loss=0.1100998803
+
+========== GRADIENT DESCENT ==========
+
+========== OPTIMISER COMPARISON ==========
+Newton iterations: 8
+GD iterations: 1102
+Newton time: 0.00673564 seconds
+GD time: 0.13703533 seconds
+Newton loss: 0.110099880285
+GD loss: 0.110099880285
+Maximum weight difference: 6.7064335735e-07
+Final Newton gradient norm: 4.2597455872e-15
+Iteration reduction factor: 137.75x
+Measured runtime speedup: 20.34x
+
+Challenge verification: PASS

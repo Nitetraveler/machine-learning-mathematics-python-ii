@@ -1,0 +1,13 @@
+PASS  T1 data splits are 3600/1200/1200
+PASS  T2 R^2 > 0.9 and GD equals closed form
+PASS  T2 ridge norm shrinks as lambda grows
+PASS  T3 logistic gradient verified and matches sklearn
+PASS  T4 metrics match sklearn and CV completed
+PASS  T5 PCA identities hold and AUC > 0.8
+PASS  T6 Gaussian detector correct and calibrated
+PASS  T7 MLP gradients verified and macro F1 > 0.85
+PASS  T8 incident report produced with recall > 0.8
+PASS  T8 scorer is deterministic
+PASS  T8 unit tests pass
+
+11/11 checks passed

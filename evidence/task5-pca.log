@@ -1,0 +1,23 @@
+component  variance   ratio  cumulative
+PC1          5.9398  0.742  0.742
+PC2          0.8150  0.102  0.844
+PC3          0.5974  0.075  0.919
+PC4          0.2811  0.035  0.954
+PC5          0.1538  0.019  0.973
+PC6          0.1080  0.014  0.987
+PC7          0.0758  0.009  0.996
+PC8          0.0316  0.004  1.000
+max |eig(cov) - SVD| = 1.33e-14
+max |ratio ours - sklearn| = 0.00e+00
+max |components difference| = 0.00e+00
+k for >= 90% explained variance: 3
+PC1 loadings: cpu_util=+0.38, mem_util=+0.34, req_rate=+0.39, disk_io_wait=+0.34, gc_pause_ms=+0.32, net_retrans=+0.26, p95_latency_ms=+0.40, error_rate=+0.38
+Mean reconstruction error: 0.65010493
+Theoretical error: 0.65010493
+Identity gap: 8.88e-16
+Full-rank reconstruction error: 1.96e-29
+Test ROC AUC: 0.998052
+Mean score normal              : 0.6559
+Mean score cpu_saturation      : 4.1760
+Mean score memory_leak         : 19.9174
+Mean score network_degradation : 195.5015

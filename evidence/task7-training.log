@@ -1,0 +1,26 @@
+Gradient check:
+  W1: relative error 1.97e-10
+  b1: relative error 9.01e-11
+  W2: relative error 1.24e-10
+  b2: relative error 3.64e-11
+Worst relative error: 1.97e-10 -> PASS
+Training:
+  epoch    1 train loss=0.335275
+  epoch   40 train loss=0.004114
+  epoch   80 train loss=0.003479
+  epoch  120 train loss=0.003438
+  epoch  160 train loss=0.003338
+  epoch  200 train loss=0.003418
+
+Test confusion matrix:
+              normal     1051        0        0        0
+      cpu_saturation        1       57        0        0
+         memory_leak        0        0       46        0
+ network_degradation        0        0        0       45
+F1 normal              : 0.999524
+F1 cpu_saturation      : 0.991304
+F1 memory_leak         : 1.000000
+F1 network_degradation : 1.000000
+Test accuracy = 0.999167
+Macro F1 = 0.997707
+Sklearn macro F1 = 0.997707

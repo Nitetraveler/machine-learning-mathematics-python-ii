@@ -1,0 +1,7 @@
+{
+  "grad_check_rel_error": 1.9984179438303933e-11,
+  "iterations": 1102,
+  "train_loss": 0.11009988028458415,
+  "max_diff_sklearn": 6.88547999001532e-05,
+  "val_accuracy": 0.9816666666666667
+}

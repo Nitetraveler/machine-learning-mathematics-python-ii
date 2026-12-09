@@ -1,0 +1,21 @@
+Comparison with scikit-learn:
+  confusion  MATCH
+  precision  MATCH
+  recall     MATCH
+  f1         MATCH
+  roc_auc    MATCH
+TP=119 FP=0 FN=30 TN=1051 AUC=0.999649
+
+Bayes-optimal threshold: 0.0909
+policy                 threshold   TP   FP   FN   prec    rec     f1    cost
+default 0.5               0.5000  119    0   30  1.000  0.799  0.888  0.2500
+F1-optimal (val)          0.3187  136    1   13  0.993  0.913  0.951  0.1092
+cost-optimal (val)        0.1579  147   15    2  0.907  0.987  0.945  0.0292
+
+5-fold cross-validation on train:
+CV lambda=0.0001: loss=0.01157, AUC=0.99987
+CV lambda=0.001: loss=0.02342, AUC=0.99984
+CV lambda=0.01: loss=0.06840, AUC=0.99859
+CV lambda=0.1: loss=0.17103, AUC=0.96331
+CV lambda=1: loss=0.29128, AUC=0.92191
+best lambda by CV log-loss: 0.0001

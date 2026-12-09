@@ -1,0 +1,4 @@
+rows=500 alerts=64 by_source={'classifier': 59, 'anomaly_detector': 64, 'both': 59}
+root causes: {'cpu_saturation': 29, 'memory_leak': 16, 'network_degradation': 19, 'unknown_anomaly': 0}
+evaluation: {'precision': 1.0, 'recall': 0.9846, 'f1': 0.9922, 'root_cause_accuracy_on_detected': 1.0}
+report written to reports/incident_report.json
